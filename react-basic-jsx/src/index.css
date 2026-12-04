@@ -1,0 +1,55 @@
+/* Base reset and design tokens for the Ghanaian Jollof Rice showcase */
+:root {
+  --bg-cream: #fff9f2;
+  --bg-warm: #fef0e1;
+  --surface: #ffffff;
+  --text-main: #241914;
+  --text-muted: #5d4a42;
+  --jollof-red: #c83b1b;
+  --jollof-deep: #8c220c;
+  --plantain-gold: #e89b28;
+  --herb-green: #2c7a4b;
+  --border-soft: #f0dfd0;
+  --shadow-sm: 0 6px 18px rgba(71, 32, 14, 0.08);
+  --shadow-lg: 0 18px 40px rgba(71, 32, 14, 0.14);
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto,
+    sans-serif;
+  color: var(--text-main);
+  background-color: var(--bg-cream);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.2;
+  color: var(--text-main);
+}
+
+p {
+  margin-top: 0;
+}
